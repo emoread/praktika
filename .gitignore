@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+.env
+.venv
+bookings.db
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+*.log
+
